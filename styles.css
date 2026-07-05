@@ -26,3 +26,9 @@ nav {
     color: white;
     margin: 0 0.6rem;
 } 
+
+.main-content {
+    background-color: red;
+    text-align: center;
+    margin-top: 5rem;
+}
