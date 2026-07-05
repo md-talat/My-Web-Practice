@@ -28,7 +28,18 @@ nav {
 } 
 
 .main-content {
-    background-color: red;
     text-align: center;
-    margin-top: 5rem;
+    margin-top: 7rem;
+}
+
+.main-content h1 {
+    font-size: 4rem;
+    color: white;
+    font-weight: bolder;
+}
+
+.main-content p {
+    color: rgb(184, 184, 184);
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
 }
